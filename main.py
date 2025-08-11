@@ -18,7 +18,7 @@ response.raise_for_status()
 will_rain = False
 weather_data = response.json()
 for hour_data in weather_data["list"]:
-    condition_code = hour_data["weather"][0]['id']
+    condition_code = hour_data["weather"][0]["id"]
     if int(condition_code) < 700:
         will_rain = True
 
