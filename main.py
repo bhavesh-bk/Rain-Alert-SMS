@@ -3,12 +3,12 @@ import os
 from twilio.rest import Client
 
 account_sid = "ACdb0a9906f25a212e36c4cdf03f826686"
-auth_token = os.environ.get("AUTH_TOKEN")
+auth_token = ""#give your own
 
 parameters = {
     "lat" : 12.9629,
     "lon" : 77.5775,
-    "appid" : os.environ.get("OWM_API_KEY")
+    "appid" : ""#give your own
 }
 
 response = requests.get(url="https://api.openweathermap.org/data/2.5/forecast", params=parameters)
