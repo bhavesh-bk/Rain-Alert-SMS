@@ -26,7 +26,7 @@ if will_rain:
     client = Client(account_sid, auth_token)
     message = client.messages.create(
         body="It's going to rain today. Be sure to bring an umbrella.",
-        from_="+17348021771",
-        to="+917899259624",
+        from_="",
+        to="",
     )
     print(message.status)
