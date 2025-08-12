@@ -2,7 +2,7 @@ import requests
 import os
 from twilio.rest import Client
 
-account_sid = "ACdb0a9906f25a212e36c4cdf03f826686"
+account_sid = ""
 auth_token = ""#give your own
 
 parameters = {
